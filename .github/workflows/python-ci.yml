@@ -27,6 +27,30 @@ jobs:
       # Step 1: Download source code
       - name: Checkout Repository
         uses: actions/checkout@v4
+        
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Inspect Git Repository
+        run: |
+          echo "Current directory:"
+          pwd
+
+          echo "Repository files:"
+          ls -la
+
+            echo "Remote repository:"
+            git remote -v
+      
+            echo "Current commit:"
+            git rev-parse HEAD
+      
+            echo "Current branch:"
+            git branch --show-current
+      
+            echo "Git status:"
+            git status
+
 
       # Step 2: Install Python
       - name: Setup Python
